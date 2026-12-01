@@ -7,9 +7,7 @@
   <rect x="8.5" y="8.5" width="268.3333333333333" height="91" rx="15.5" fill="none" stroke="none"/>
 </g>
 <path d="M72 24V84" stroke="#e6dfd2" stroke-width="1.5" stroke-dasharray="3 5"/>
-<g transform="translate(28 42) scale(1)" fill="none" stroke="#c48a1c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" />
-  <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
-  <path d="M2 12h20" /></g>
+<g transform="translate(28 42) scale(1)" fill="none" stroke="#c48a1c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" /><path d="M2 12h20" /></g>
 <text x="92" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.6" fill="#7b7468">WEBSITE</text>
 <text x="92" y="70" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1d1f23">zakiego.com</text>
 <text x="259.3333333333333" y="70" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="16" fill="#7b7468">↗</text></svg>

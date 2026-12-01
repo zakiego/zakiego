@@ -1,6 +1,6 @@
 <p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/boarding-pass-dark.svg"><img src="assets/boarding-pass-light.svg" width="840" alt="Boarding pass with my photo: M. Zakiyuddin Munziri, software engineer, from Banjarmasin (BDJ) to anywhere (ANY), since 2021"></picture><br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/pull-requests-dark.svg"><img src="assets/pull-requests-light.svg" width="840" alt="Pull requests by month: 2,096 in the last 12 months, 2,225 all time"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/pull-requests-dark.svg"><img src="assets/pull-requests-light.svg" width="840" alt="Pull requests by month for the last 12 months"></picture>
 </p>
 
 <p>
