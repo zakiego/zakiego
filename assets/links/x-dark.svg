@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="112" viewBox="0 0 280 112" role="img" aria-label="X: @zakiego">
+<defs><filter id="sh" x="-5%" y="-10%" width="110%" height="130%"><feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#000" flood-opacity="0.18"/></filter><mask id="m"><rect x="0" y="0" width="294.66666666666663" height="120" fill="#fff"/><circle cx="69.33333333333331" cy="8" r="9" fill="#000"/><circle cx="69.33333333333331" cy="100" r="9" fill="#000"/></mask>
+<clipPath id="k"><rect x="5.333333333333314" y="8" width="269.3333333333333" height="92" rx="16"/></clipPath></defs>
+<g mask="url(#m)" filter="url(#sh)">
+  <rect x="5.333333333333314" y="8" width="269.3333333333333" height="92" rx="16" fill="#1c2128"/>
+  <g clip-path="url(#k)"><rect x="5.333333333333314" y="8" width="64" height="92" fill="#0c1117"/></g>
+  <rect x="5.833333333333314" y="8.5" width="268.3333333333333" height="91" rx="15.5" fill="none" stroke="#30363d"/>
+</g>
+<path d="M69.33333333333331 24V84" stroke="#30363d" stroke-width="1.5" stroke-dasharray="3 5"/>
+<path transform="translate(26.333333333333314 43) scale(0.9166666666666666)" d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z" fill="#e3b341"/>
+<text x="89.33333333333331" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.6" fill="#8d96a0">X</text>
+<text x="89.33333333333331" y="70" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#e6edf3">@zakiego</text>
+<text x="256.66666666666663" y="70" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="16" fill="#8d96a0">↗</text></svg>
