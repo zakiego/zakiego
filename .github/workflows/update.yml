@@ -1,0 +1,49 @@
+name: Update profile cards
+
+on:
+  schedule:
+    - cron: "0 23 * * *" # 07:00 WITA
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile-cards
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
+      - name: Check the token is set
+        env:
+          GH_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::error::Add a PROFILE_STATS_TOKEN secret (classic token with repo and read:user) so private PRs and contributions are counted."
+            exit 1
+          fi
+
+      - name: Redraw the cards
+        env:
+          GH_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN }}
+        run: node scripts/build.mjs
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- assets; then
+            echo "No changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets
+          git commit -m "chore(assets): refresh profile cards"
+          git push
